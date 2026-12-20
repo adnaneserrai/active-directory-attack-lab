@@ -1,4 +1,4 @@
-# CyberLab 2026: Zero to Dominance
+# Active Directory Attack Lab: Zero to Dominance
 
 A custom, minimalist Active Directory penetration testing lab, built from scratch and fully compromised through a complete attack chain — from an unauthenticated physical bypass to full Domain Dominance (DCSync).
 
@@ -69,7 +69,7 @@ impacket-secretsdump cyber.local/Administrateur@192.168.15.10 -hashes 'aad3b435b
 
 ### Network architecture
 
-![CyberLab 2026 Architecture](Architecture%20Minilab_en.png)
+![Active Directory Attack Lab architecture](Architecture%20Minilab_en.png)
 
 ## Skills demonstrated
 
